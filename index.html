@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CarePlus Multispeciality Clinic & Hospital (Get Well Clinic) - Advanced Healthcare, Trusted Care. Book appointments online, check health packages, view diagnostics reports.">
+    <meta name="theme-color" content="#0d9488">
+    <title>Get Well Clinic | CarePlus Multispeciality Hospital</title>
+    
+    <!-- SEO & Social Open Graph Meta Tags -->
+    <meta property="og:title" content="Get Well Clinic | CarePlus Multispeciality Hospital">
+    <meta property="og:description" content="Providing high quality clinical treatments across 20+ medical specialties. Book appointments, download lab reports, and manage health plans.">
+    <meta property="og:image" content="assets/doctor_arjun.png">
+    <meta property="og:url" content="http://localhost:3000">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- PWA Web App Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Schema.org JSON-LD Structured Data for Local Healthcare Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "CarePlus Multispeciality Clinic & Hospital",
+      "alternateName": "Get Well Clinic",
+      "image": "assets/doctor_arjun.png",
+      "@id": "http://localhost:3000/#hospital",
+      "url": "http://localhost:3000",
+      "telephone": "+919876543210",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Healthcare Avenue",
+        "addressLocality": "Chennai",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "600001",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 13.0827,
+        "longitude": 80.2707
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "08:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "00:00",
+          "closes": "23:59",
+          "description": "Emergency Services Only"
+        }
+      ],
+      "medicalSpecialty": [
+        "Cardiovascular",
+        "Dermatology",
+        "Orthopedic",
+        "Pediatric",
+        "Gynecological",
+        "Neurology",
+        "Physiotherapy"
+      ]
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Main JavaScript Logic (Deferred for Performance Optimization) -->
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!-- Accessibility Skip to Main Content Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Top Alert Bar / Announcement -->
+    <div class="top-announcement">
+        <div class="container container-flex">
+            <span class="announcement-text"><i class="fa-solid fa-circle-exclamation text-teal pulse-icon"></i> <strong>24/7 Emergency Line:</strong> <a href="tel:+919876543210">+91 98765 43210</a></span>
+            <div class="top-announcement-right">
+                <span class="working-hours-summary"><i class="fa-regular fa-clock"></i> Mon - Sat: 8:00 AM - 9:00 PM</span>
+                <span class="divider">|</span>
+                <a href="#contact" class="top-link"><i class="fa-solid fa-location-dot"></i> Chennai, India</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon-wrapper">
+                    <i class="fa-solid fa-house-medical logo-icon"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">Care<span>Plus</span></span>
+                    <span class="logo-subtitle">Get Well Clinic</span>
+                </div>
+            </a>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#specialities" class="nav-link">Specialities</a></li>
+                    <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                    <li><a href="#packages" class="nav-link">Health Packages</a></li>
+                    <li><a href="#diagnostics" class="nav-link">Diagnostics</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Actions Header -->
+            <div class="header-actions">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <button class="btn btn-secondary btn-portal" id="portalBtn" aria-label="Patient Portal">
+                    <i class="fa-solid fa-user-injured"></i> <span>Patient Portal</span>
+                </button>
+                <a href="#booking" class="btn btn-primary btn-cta-header">
+                    <i class="fa-regular fa-calendar-check"></i> <span>Book Appointment</span>
+                </a>
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-bg-accent"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-trusted">
+                        <i class="fa-solid fa-shield-halved"></i> <span>Trusted Healthcare Partner</span>
+                    </div>
+                    <h1 class="hero-headline">Advanced Healthcare, <br><span class="gradient-text">Trusted Care</span></h1>
+                    <p class="hero-subheading">Providing quality healthcare through experienced doctors, modern medical technology, comprehensive diagnostics, and patient-centered care.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#booking" class="btn btn-primary btn-lg">
+                            <i class="fa-solid fa-calendar-plus"></i> Book Appointment
+                        </a>
+                        <a href="#doctors" class="btn btn-outline btn-lg">
+                            <i class="fa-solid fa-user-doctor"></i> Find a Doctor
+                        </a>
+                        <a href="tel:+919876543210" class="btn btn-danger btn-lg">
+                            <i class="fa-solid fa-truck-medical"></i> Emergency Care
+                        </a>
+                    </div>
+
+                    <!-- Statistics Grid -->
+                    <div class="stats-grid">
+                        <div class="stat-card reveal-item">
+                            <div class="stat-icon-wrapper text-blue">
+                                <i class="fa-solid fa-user-md"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3 class="stat-number" data-count="50">50+</h3>
+                                <p class="stat-label">Expert Doctors</p>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal-item">
+                            <div class="stat-icon-wrapper text-teal">
+                                <i class="fa-solid fa-briefcase-medical"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3 class="stat-number" data-count="20">20+</h3>
+                                <p class="stat-label">Medical Specialities</p>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal-item">
+                            <div class="stat-icon-wrapper text-green">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3 class="stat-number" data-count="100000">100,000+</h3>
+                                <p class="stat-label">Patients Served</p>
+                            </div>
+                        </div>
+                        <div class="stat-card reveal-item">
+                            <div class="stat-icon-wrapper text-red">
+                                <i class="fa-solid fa-clock"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3 class="stat-number">24/7</h3>
+                                <p class="stat-label">Emergency Support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Interactive Widget -->
+                <div class="hero-widget-panel">
+                    <div class="widget-header">
+                        <h3><i class="fa-solid fa-magnifying-glass"></i> Quick Medical Finder</h3>
+                        <p>Search symptoms, doctors or specific treatments</p>
+                    </div>
+                    <div class="widget-body">
+                        <div class="search-box">
+                            <i class="fa-solid fa-search search-icon"></i>
+                            <input type="text" id="quickSearchInput" placeholder="Try 'Cardiologist', 'ECG', 'Dr. Arjun'...">
+                            <button id="quickSearchClear" class="clear-btn" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
+                        </div>
+                        
+                        <div class="search-results-box" id="searchResultsBox">
+                            <div class="search-results-list" id="searchResultsList">
+                                <!-- Dynamic search results -->
+                            </div>
+                        </div>
+
+                        <div class="widget-shortcuts">
+                            <span>Popular:</span>
+                            <button class="shortcut-tag" data-tag="Cardiology">Cardiology</button>
+                            <button class="shortcut-tag" data-tag="Dermatology">Dermatology</button>
+                            <button class="shortcut-tag" data-tag="Blood Tests">Blood Tests</button>
+                            <button class="shortcut-tag" data-tag="Dr. Arjun">Dr. Arjun Kumar</button>
+                        </div>
+
+                        <!-- Emergency Callout Widget -->
+                        <div class="widget-emergency">
+                            <div class="emergency-inner">
+                                <div class="emergency-icon-circle animate-pulse">
+                                    <i class="fa-solid fa-phone-volume"></i>
+                                </div>
+                                <div class="emergency-info">
+                                    <h4>Ambulance Hotline</h4>
+                                    <a href="tel:+919876543210">+91 98765 43210</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about-section section-padding" id="about">
+            <div class="container">
+                <div class="grid-2-cols align-center">
+                    <div class="about-visual reveal-item">
+                        <div class="about-image-collage">
+                            <div class="collage-main-frame">
+                                <div class="collage-bg-pattern"></div>
+                                <div class="glass-info-card top-left animate-float">
+                                    <i class="fa-solid fa-award text-gold"></i>
+                                    <div>
+                                        <h4>NABH Accredited</h4>
+                                        <p>Highest standards of safety</p>
+                                    </div>
+                                </div>
+                                <div class="glass-info-card bottom-right animate-float-delayed">
+                                    <i class="fa-solid fa-heart-pulse text-red"></i>
+                                    <div>
+                                        <h4>100% Care</h4>
+                                        <p>Patient-first approach</p>
+                                    </div>
+                                </div>
+                                <div class="about-hero-card-img">
+                                    <i class="fa-solid fa-hospital-user main-visual-icon"></i>
+                                    <span>CarePlus Hospital</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-content">
+                        <span class="section-badge">About CarePlus</span>
+                        <h2 class="section-title">Your Health is Our Priority</h2>
+                        <p class="section-description">CarePlus Multispeciality Clinic & Hospital is committed to delivering accessible, affordable, and high-quality healthcare. Our experienced specialists, advanced medical infrastructure, and patient-first approach help us provide exceptional care for individuals and families.</p>
+                        
+                        <!-- Mission / Vision Cards -->
+                        <div class="mission-vision-grid">
+                            <div class="mv-card">
+                                <div class="mv-icon-wrapper blue-gradient">
+                                    <i class="fa-solid fa-bullseye"></i>
+                                </div>
+                                <div class="mv-details">
+                                    <h3>Our Mission</h3>
+                                    <p>To provide compassionate, accessible, and high-quality healthcare.</p>
+                                </div>
+                            </div>
+                            <div class="mv-card">
+                                <div class="mv-icon-wrapper teal-gradient">
+                                    <i class="fa-solid fa-eye"></i>
+                                </div>
+                                <div class="mv-details">
+                                    <h3>Our Vision</h3>
+                                    <p>To become the most trusted healthcare provider through innovation and excellence.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini highlights list -->
+                        <div class="about-check-list">
+                            <div class="check-item">
+                                <i class="fa-solid fa-circle-check text-teal"></i>
+                                <span>Advanced Diagnostics Lab</span>
+                            </div>
+                            <div class="check-item">
+                                <i class="fa-solid fa-circle-check text-teal"></i>
+                                <span>Multi-Specialty Expert Teams</span>
+                            </div>
+                            <div class="check-item">
+                                <i class="fa-solid fa-circle-check text-teal"></i>
+                                <span>Tele-consultation Available</span>
+                            </div>
+                            <div class="check-item">
+                                <i class="fa-solid fa-circle-check text-teal"></i>
+                                <span>Emergency Medical Services</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section section-padding bg-light-gray" id="services">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Comprehensive Offerings</span>
+                    <h2 class="section-title">Our Medical Services</h2>
+                    <p class="section-subtitle">We offer a wide range of inpatient, outpatient, diagnostic, and preventive healthcare services tailored to support your health journey.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-teal-soft">
+                            <i class="fa-solid fa-user-doctor text-teal"></i>
+                        </div>
+                        <h3>Doctor Consultation</h3>
+                        <p>In-person clinical evaluations with senior multi-specialty consultants for personalized care plans.</p>
+                        <a href="#booking" class="service-link">Book Consult <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-blue-soft">
+                            <i class="fa-solid fa-laptop-medical text-blue"></i>
+                        </div>
+                        <h3>Online Consultation</h3>
+                        <p>Consult with our expert doctors from the comfort of your home via highly secure video calls.</p>
+                        <a href="#booking" class="service-link" data-online="true">Book Teleconsult <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-green-soft">
+                            <i class="fa-solid fa-microscope text-green"></i>
+                        </div>
+                        <h3>Diagnostics</h3>
+                        <p>Fully automated pathology, biochemistry, and high-fidelity radiology assessments for accurate diagnosis.</p>
+                        <a href="#diagnostics" class="service-link">View Tests <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-purple-soft">
+                            <i class="fa-solid fa-file-medical text-purple"></i>
+                        </div>
+                        <h3>Health Checkups</h3>
+                        <p>Structured preventive screening packages customized for age groups and lifestyle risk factors.</p>
+                        <a href="#packages" class="service-link">View Packages <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-cyan-soft">
+                            <i class="fa-solid fa-flask-vial text-cyan"></i>
+                        </div>
+                        <h3>Laboratory Services</h3>
+                        <p>Advanced medical test execution with home collection sample service and digital reporting protocols.</p>
+                        <a href="#diagnostics" class="service-link">Order Lab Work <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-orange-soft">
+                            <i class="fa-solid fa-prescription-bottle-medical text-orange"></i>
+                        </div>
+                        <h3>Pharmacy Services</h3>
+                        <p>Genuine medicines and medical equipment available 24/7 with home delivery for registered patients.</p>
+                        <a href="#contact" class="service-link">Order Medicine <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 7 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-red-soft">
+                            <i class="fa-solid fa-syringe text-red"></i>
+                        </div>
+                        <h3>Vaccination Programs</h3>
+                        <p>Pediatric and adult immunization charts administered by trained personnel adhering to WHO schedules.</p>
+                        <a href="#booking" class="service-link">Schedule Vaccine <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <!-- Service 8 -->
+                    <div class="service-card reveal-item">
+                        <div class="service-icon-box bg-pink-soft">
+                            <i class="fa-solid fa-heart-circle-check text-pink"></i>
+                        </div>
+                        <h3>Preventive Healthcare</h3>
+                        <p>Custom wellness coaching, nutrition advice, and lifestyle management plans to prevent chronic illnesses.</p>
+                        <a href="#booking" class="service-link">Get Wellness Plan <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Specialities Section -->
+        <section class="specialities-section section-padding" id="specialities">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Centers of Excellence</span>
+                    <h2 class="section-title">Medical Specialities</h2>
+                    <p class="section-subtitle">Our tertiary clinics cover a complete spectrum of medical and surgical care, supported by state-of-the-art facilities.</p>
+                </div>
+
+                <!-- Specialities Grid (12 Items) -->
+                <div class="specialities-grid">
+                    <!-- General Medicine -->
+                    <div class="speciality-card reveal-item" data-specialty="General Medicine">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-stethoscope"></i>
+                        </div>
+                        <h4>General Medicine</h4>
+                        <p>Diagnosis, prevention, and treatment of adult health conditions and lifestyle disorders.</p>
+                    </div>
+                    <!-- Cardiology -->
+                    <div class="speciality-card reveal-item" data-specialty="Cardiology">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <h4>Cardiology</h4>
+                        <p>Advanced cardiovascular disease care, angiography, structural heart support, and diagnostics.</p>
+                    </div>
+                    <!-- Neurology -->
+                    <div class="speciality-card reveal-item" data-specialty="Neurology">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h4>Neurology</h4>
+                        <p>Specialized treatments for stroke, brain injuries, neuromuscular ailments, and nerve diseases.</p>
+                    </div>
+                    <!-- Orthopedics -->
+                    <div class="speciality-card reveal-item" data-specialty="Orthopedics">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-bone"></i>
+                        </div>
+                        <h4>Orthopedics</h4>
+                        <p>Bone, joint, and spine healthcare, joint replacements, trauma care, and athletic medicine.</p>
+                    </div>
+                    <!-- Pediatrics -->
+                    <div class="speciality-card reveal-item" data-specialty="Pediatrics">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-baby"></i>
+                        </div>
+                        <h4>Pediatrics</h4>
+                        <p>Comprehensive health management, vaccinations, and critical care for infants, kids, and teens.</p>
+                    </div>
+                    <!-- Dermatology -->
+                    <div class="speciality-card reveal-item" data-specialty="Dermatology">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-hand-dots"></i>
+                        </div>
+                        <h4>Dermatology</h4>
+                        <p>Expert clinical and aesthetic skin care, hair treatments, and cosmetic dermatology.</p>
+                    </div>
+                    <!-- ENT -->
+                    <div class="speciality-card reveal-item" data-specialty="ENT">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-ear-deaf"></i>
+                        </div>
+                        <h4>ENT</h4>
+                        <p>Ear, nose, throat diagnosis, audiometry, balance assessments, and corrective surgeries.</p>
+                    </div>
+                    <!-- Gynecology -->
+                    <div class="speciality-card reveal-item" data-specialty="Gynecology">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-person-pregnant"></i>
+                        </div>
+                        <h4>Gynecology</h4>
+                        <p>Maternity management, prenatal care, advanced diagnostics, and reproductive medicine.</p>
+                    </div>
+                    <!-- Dentistry -->
+                    <div class="speciality-card reveal-item" data-specialty="Dentistry">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-tooth"></i>
+                        </div>
+                        <h4>Dentistry</h4>
+                        <p>Orthodontic care, cosmetic styling, root canals, oral surgery, and preventative dentistry.</p>
+                    </div>
+                    <!-- Pulmonology -->
+                    <div class="speciality-card reveal-item" data-specialty="Pulmonology">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-lungs"></i>
+                        </div>
+                        <h4>Pulmonology</h4>
+                        <p>Management of asthma, COPD, interstitial lung disorders, and sleep-related breathing problems.</p>
+                    </div>
+                    <!-- Urology -->
+                    <div class="speciality-card reveal-item" data-specialty="Urology">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-kidney"></i>
+                        </div>
+                        <h4>Urology</h4>
+                        <p>Care for kidney stones, prostate health, and specialized treatments for urinary tract conditions.</p>
+                    </div>
+                    <!-- Physiotherapy -->
+                    <div class="speciality-card reveal-item" data-specialty="Physiotherapy">
+                        <div class="spec-icon">
+                            <i class="fa-solid fa-person-running"></i>
+                        </div>
+                        <h4>Physiotherapy</h4>
+                        <p>Post-surgical rehab, movement optimization, joint care, and neuromuscular physical therapy.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors Section -->
+        <section class="doctors-section section-padding bg-light-gray" id="doctors">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Medical Faculty</span>
+                    <h2 class="section-title">Our Expert Doctors</h2>
+                    <p class="section-subtitle">Consult with our panel of highly qualified, board-certified healthcare professionals dedicated to medical excellence.</p>
+                </div>
+
+                <!-- Doctors Card Grid -->
+                <div class="doctors-grid">
+                    <!-- Doctor 1: Arjun Kumar -->
+                    <div class="doctor-card reveal-item" data-doctor-name="Dr. Arjun Kumar" data-doctor-spec="Cardiology">
+                        <div class="doctor-image-wrapper">
+                            <img src="assets/doctor_arjun.png" alt="Dr. Arjun Kumar - Cardiologist" loading="lazy">
+                            <div class="doctor-overlay">
+                                <div class="doctor-socials">
+                                    <a href="#" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" aria-label="ResearchGate Profile"><i class="fa-brands fa-researchgate"></i></a>
+                                    <a href="#" aria-label="Mail"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doc-badge">Cardiologist</span>
+                            <h3>Dr. Arjun Kumar</h3>
+                            <div class="doc-meta">
+                                <span class="doc-exp"><i class="fa-solid fa-graduation-cap"></i> 15+ Years Experience</span>
+                                <span class="doc-timings"><i class="fa-regular fa-clock"></i> Mon – Sat (9:00 AM – 1:00 PM)</span>
+                            </div>
+                            <button class="btn btn-secondary btn-full btn-book-doc" data-doc="Dr. Arjun Kumar" data-dept="Cardiology">
+                                Book Appointment
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Doctor 2: Priya Sharma -->
+                    <div class="doctor-card reveal-item" data-doctor-name="Dr. Priya Sharma" data-doctor-spec="Dermatology">
+                        <div class="doctor-image-wrapper">
+                            <img src="assets/doctor_priya.png" alt="Dr. Priya Sharma - Dermatologist" loading="lazy">
+                            <div class="doctor-overlay">
+                                <div class="doctor-socials">
+                                    <a href="#" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" aria-label="ResearchGate Profile"><i class="fa-brands fa-researchgate"></i></a>
+                                    <a href="#" aria-label="Mail"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doc-badge">Dermatologist</span>
+                            <h3>Dr. Priya Sharma</h3>
+                            <div class="doc-meta">
+                                <span class="doc-exp"><i class="fa-solid fa-graduation-cap"></i> 10+ Years Experience</span>
+                                <span class="doc-timings"><i class="fa-regular fa-clock"></i> Mon – Fri (2:00 PM – 5:00 PM)</span>
+                            </div>
+                            <button class="btn btn-secondary btn-full btn-book-doc" data-doc="Dr. Priya Sharma" data-dept="Dermatology">
+                                Book Appointment
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Doctor 3: Rahul Menon -->
+                    <div class="doctor-card reveal-item" data-doctor-name="Dr. Rahul Menon" data-doctor-spec="Orthopedics">
+                        <div class="doctor-image-wrapper">
+                            <img src="assets/doctor_rahul.png" alt="Dr. Rahul Menon - Orthopedic Specialist" loading="lazy">
+                            <div class="doctor-overlay">
+                                <div class="doctor-socials">
+                                    <a href="#" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" aria-label="ResearchGate Profile"><i class="fa-brands fa-researchgate"></i></a>
+                                    <a href="#" aria-label="Mail"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doc-badge">Orthopedic Specialist</span>
+                            <h3>Dr. Rahul Menon</h3>
+                            <div class="doc-meta">
+                                <span class="doc-exp"><i class="fa-solid fa-graduation-cap"></i> 12+ Years Experience</span>
+                                <span class="doc-timings"><i class="fa-regular fa-clock"></i> Mon – Sat (10:00 AM – 2:00 PM)</span>
+                            </div>
+                            <button class="btn btn-secondary btn-full btn-book-doc" data-doc="Dr. Rahul Menon" data-dept="Orthopedics">
+                                Book Appointment
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Doctor 4: Meera Iyer -->
+                    <div class="doctor-card reveal-item" data-doctor-name="Dr. Meera Iyer" data-doctor-spec="Pediatrics">
+                        <div class="doctor-image-wrapper">
+                            <img src="assets/doctor_meera.png" alt="Dr. Meera Iyer - Pediatrician" loading="lazy">
+                            <div class="doctor-overlay">
+                                <div class="doctor-socials">
+                                    <a href="#" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" aria-label="ResearchGate Profile"><i class="fa-brands fa-researchgate"></i></a>
+                                    <a href="#" aria-label="Mail"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="doctor-info">
+                            <span class="doc-badge">Pediatrician</span>
+                            <h3>Dr. Meera Iyer</h3>
+                            <div class="doc-meta">
+                                <span class="doc-exp"><i class="fa-solid fa-graduation-cap"></i> 9+ Years Experience</span>
+                                <span class="doc-timings"><i class="fa-regular fa-clock"></i> Mon – Sat (4:00 PM – 7:00 PM)</span>
+                            </div>
+                            <button class="btn btn-secondary btn-full btn-book-doc" data-doc="Dr. Meera Iyer" data-dept="Pediatrics">
+                                Book Appointment
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Booking Form Section -->
+        <section class="booking-section section-padding" id="booking">
+            <div class="booking-parallax-bg"></div>
+            <div class="container">
+                <div class="booking-wrapper">
+                    <!-- Left: Info Panel -->
+                    <div class="booking-info-panel">
+                        <span class="panel-badge">Instant Booking</span>
+                        <h2>Schedule Your Appointment Online</h2>
+                        <p>Take control of your health journey by reserving a slot. Choose your department and preferred medical professional, and we will confirm your slot instantly via SMS/Email.</p>
+                        
+                        <div class="booking-features">
+                            <div class="b-feat-item">
+                                <div class="b-feat-icon"><i class="fa-solid fa-user-check"></i></div>
+                                <div>
+                                    <h4>Verified Consultants</h4>
+                                    <p>Select from over 50+ board certified specialists</p>
+                                </div>
+                            </div>
+                            <div class="b-feat-item">
+                                <div class="b-feat-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                                <div>
+                                    <h4>Realtime Availability</h4>
+                                    <p>Live schedule lookup for flexible slot allocations</p>
+                                </div>
+                            </div>
+                            <div class="b-feat-item">
+                                <div class="b-feat-icon"><i class="fa-solid fa-bell"></i></div>
+                                <div>
+                                    <h4>Instant Reminders</h4>
+                                    <p>Receive WhatsApp and email alerts before the visit</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Help Widget -->
+                        <div class="help-cta-box">
+                            <div class="help-icon"><i class="fa-solid fa-headset"></i></div>
+                            <div>
+                                <span>Need booking assistance?</span>
+                                <strong><a href="tel:+919876543210">+91 98765 43210</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Booking Form Card -->
+                    <div class="booking-form-card">
+                        <div class="card-header">
+                            <h3>Appointment Request</h3>
+                            <p>Fields with asterisk (*) are mandatory</p>
+                        </div>
+                        <form id="appointmentForm" class="appointment-form" novalidate>
+                            <!-- Grid Name & Mobile -->
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="fullName">Full Name <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-regular fa-user input-icon"></i>
+                                        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                                    </div>
+                                    <span class="error-msg" id="fullNameError">Please enter your name</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="mobileNumber">Mobile Number <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-mobile-screen input-icon"></i>
+                                        <input type="tel" id="mobileNumber" name="mobileNumber" placeholder="10-digit mobile number" required pattern="[6-9][0-9]{9}">
+                                    </div>
+                                    <span class="error-msg" id="mobileError">Please enter a valid 10-digit mobile number</span>
+                                </div>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="emailAddress">Email Address <span class="required">*</span></label>
+                                <div class="input-wrapper">
+                                    <i class="fa-regular fa-envelope input-icon"></i>
+                                    <input type="email" id="emailAddress" name="emailAddress" placeholder="example@domain.com" required>
+                                </div>
+                                <span class="error-msg" id="emailError">Please enter a valid email address</span>
+                            </div>
+
+                            <!-- Grid Dept & Doctor -->
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="bookingDepartment">Select Department <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-building-user input-icon"></i>
+                                        <select id="bookingDepartment" name="bookingDepartment" required>
+                                            <option value="" disabled selected>Choose Specialty</option>
+                                            <option value="General Medicine">General Medicine</option>
+                                            <option value="Cardiology">Cardiology</option>
+                                            <option value="Neurology">Neurology</option>
+                                            <option value="Orthopedics">Orthopedics</option>
+                                            <option value="Pediatrics">Pediatrics</option>
+                                            <option value="Dermatology">Dermatology</option>
+                                            <option value="ENT">ENT</option>
+                                            <option value="Gynecology">Gynecology</option>
+                                            <option value="Dentistry">Dentistry</option>
+                                            <option value="Pulmonology">Pulmonology</option>
+                                            <option value="Urology">Urology</option>
+                                            <option value="Physiotherapy">Physiotherapy</option>
+                                        </select>
+                                    </div>
+                                    <span class="error-msg" id="deptError">Please select a specialty</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookingDoctor">Select Doctor <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-solid fa-user-md input-icon"></i>
+                                        <select id="bookingDoctor" name="bookingDoctor" required disabled>
+                                            <option value="" disabled selected>Select specialty first</option>
+                                            <!-- Dynamically filled by JS -->
+                                        </select>
+                                    </div>
+                                    <span class="error-msg" id="doctorError">Please select a physician</span>
+                                </div>
+                            </div>
+
+                            <!-- Grid Date & Time -->
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="appointmentDate">Appointment Date <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-regular fa-calendar input-icon"></i>
+                                        <input type="date" id="appointmentDate" name="appointmentDate" required>
+                                    </div>
+                                    <span class="error-msg" id="dateError">Please pick a future date</span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="preferredTime">Preferred Time <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <i class="fa-regular fa-clock input-icon"></i>
+                                        <select id="preferredTime" name="preferredTime" required>
+                                            <option value="" disabled selected>Select Slot</option>
+                                            <option value="Morning (9:00 AM - 12:00 PM)">Morning (9:00 AM - 12:00 PM)</option>
+                                            <option value="Afternoon (12:00 PM - 4:00 PM)">Afternoon (12:00 PM - 4:00 PM)</option>
+                                            <option value="Evening (4:00 PM - 8:00 PM)">Evening (4:00 PM - 8:00 PM)</option>
+                                        </select>
+                                    </div>
+                                    <span class="error-msg" id="timeError">Please choose a preferred time slot</span>
+                                </div>
+                            </div>
+
+                            <!-- Consent checkbox -->
+                            <div class="form-consent">
+                                <input type="checkbox" id="smsConsent" name="smsConsent" checked>
+                                <label for="smsConsent">I consent to receive clinic notifications, updates and scheduling alerts over mobile and email.</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full btn-lg" id="submitAppointment">
+                                <i class="fa-regular fa-check-circle"></i> Submit Appointment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diagnostics Section -->
+        <section class="diagnostics-section section-padding bg-light-gray" id="diagnostics">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Precise Reports</span>
+                    <h2 class="section-title">Diagnostics & Imaging</h2>
+                    <p class="section-subtitle">Our diagnostics center features advanced imaging and testing solutions to support clinic consultations.</p>
+                </div>
+
+                <div class="diagnostics-grid">
+                    <!-- Diagnostic 1 -->
+                    <div class="diag-card reveal-item" data-diag="Blood Tests">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-droplet"></i></div>
+                        <h4>Blood Tests</h4>
+                        <p>Routine CBC, lipid panels, diabetic reviews, thyroid parameters, and custom panels.</p>
+                        <span class="diag-meta"><i class="fa-regular fa-clock"></i> Report within 6 Hours</span>
+                    </div>
+                    <!-- Diagnostic 2 -->
+                    <div class="diag-card reveal-item" data-diag="ECG">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h4>ECG</h4>
+                        <p>Standard 12-lead electrocardiograms to record cardiac electrical patterns rapidly.</p>
+                        <span class="diag-meta"><i class="fa-regular fa-clock"></i> Instant report delivery</span>
+                    </div>
+                    <!-- Diagnostic 3 -->
+                    <div class="diag-card reveal-item" data-diag="X-Ray">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-bone"></i></div>
+                        <h4>X-Ray</h4>
+                        <p>High-resolution digital skeletal imaging with ultra-low radiation protocols.</p>
+                        <span class="diag-meta"><i class="fa-regular fa-clock"></i> Delivery in 30 Mins</span>
+                    </div>
+                    <!-- Diagnostic 4 -->
+                    <div class="diag-card reveal-item" data-diag="Ultrasound">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-wave-square"></i></div>
+                        <h4>Ultrasound</h4>
+                        <p>Abdomen, obstetric, pelvic, and Doppler screens performed by senior radiologists.</p>
+                        <span class="diag-meta"><i class="fa-regular fa-clock"></i> Delivery in 2 Hours</span>
+                    </div>
+                    <!-- Diagnostic 5 -->
+                    <div class="diag-card reveal-item" data-diag="MRI">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-circle-notch"></i></div>
+                        <h4>MRI</h4>
+                        <p>3 Tesla silent scan protocols for clear brain, spine, joint and abdominal details.</p>
+                        <span class="diag-meta"><i class="fa-regular fa-clock"></i> Delivery in 12 Hours</span>
+                    </div>
+                    <!-- Diagnostic 6 -->
+                    <div class="diag-card reveal-item" data-diag="CT Scan">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-database"></i></div>
+                        <h4>CT Scan</h4>
+                        <p>Ultra-fast multi-slice scanners providing high fidelity chest, brain, and cardiac scans.</p>
+                        <span class="diag-meta"><i class="fa-regular fa-clock"></i> Delivery in 8 Hours</span>
+                    </div>
+                    <!-- Diagnostic 7 -->
+                    <div class="diag-card reveal-item" data-diag="TMT">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-person-walking-treadmill"></i></div>
+                        <h4>TMT</h4>
+                        <p>Computerized Treadmill Test monitored by cardiologists to evaluate exercise stress.</p>
+                        <span class="diag-meta"><i class="fa-regular fa-clock"></i> Instant report delivery</span>
+                    </div>
+                    <!-- Diagnostic 8 -->
+                    <div class="diag-card reveal-item" data-diag="Home Sample Collection">
+                        <div class="diag-icon-circle blue-gradient"><i class="fa-solid fa-house-chimney-user"></i></div>
+                        <h4>Home Sample Collection</h4>
+                        <p>Hygienic sample collection by qualified phlebotomists from your home or office.</p>
+                        <span class="diag-meta"><i class="fa-solid fa-circle-check text-green"></i> Easy online booking</span>
+                    </div>
+                </div>
+
+                <div class="diagnostics-cta text-center reveal-item">
+                    <div class="diag-callout">
+                        <p><i class="fa-solid fa-truck-pickup text-teal"></i> Have a doctor's prescription? We pick up blood and urine samples from your doorstep.</p>
+                        <button class="btn btn-primary" id="btnHomeCollection"><i class="fa-solid fa-vial"></i> Book Home Sample Collection</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Health Check Packages Section -->
+        <section class="packages-section section-padding" id="packages">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Wellness Subscriptions</span>
+                    <h2 class="section-title">Preventive Health Packages</h2>
+                    <p class="section-subtitle">Select custom checkup profiles created to ensure early risk assessment and proactive wellness management.</p>
+                </div>
+
+                <div class="packages-grid">
+                    <!-- Package 1: Basic Health Checkup -->
+                    <div class="package-card reveal-item">
+                        <div class="pkg-header">
+                            <h3>Basic Health Checkup</h3>
+                            <p class="pkg-subtitle">Essential wellness check</p>
+                            <div class="pkg-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">999</span>
+                            </div>
+                        </div>
+                        <div class="pkg-body">
+                            <ul class="pkg-features">
+                                <li><i class="fa-solid fa-check-circle"></i> Complete Blood Test (CBC)</li>
+                                <li><i class="fa-solid fa-check-circle"></i> BMI & Vitals Check</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Senior Doctor Consultation</li>
+                                <li class="pkg-disabled"><i class="fa-solid fa-times-circle"></i> ECG Screen</li>
+                                <li class="pkg-disabled"><i class="fa-solid fa-times-circle"></i> Kidney & Liver Profile</li>
+                            </ul>
+                            <button class="btn btn-secondary btn-full pkg-btn-book" data-package="Basic Health Checkup">Book Package</button>
+                        </div>
+                    </div>
+
+                    <!-- Package 2: Executive Health Checkup (Recommended) -->
+                    <div class="package-card featured-pkg reveal-item">
+                        <div class="pkg-badge">Best Value</div>
+                        <div class="pkg-header">
+                            <h3>Executive Health Checkup</h3>
+                            <p class="pkg-subtitle">Full body assessment</p>
+                            <div class="pkg-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">2,499</span>
+                            </div>
+                        </div>
+                        <div class="pkg-body">
+                            <ul class="pkg-features">
+                                <li><i class="fa-solid fa-check-circle"></i> Complete Blood Profile (CBC, LFT, KFT)</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Digital 12-Lead ECG</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Consultant Physician Consultation</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Urine Analysis (Routine)</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Cholesterol / Lipid Profile</li>
+                            </ul>
+                            <button class="btn btn-primary btn-full pkg-btn-book" data-package="Executive Health Checkup">Book Package</button>
+                        </div>
+                    </div>
+
+                    <!-- Package 3: Heart Health Package -->
+                    <div class="package-card reveal-item">
+                        <div class="pkg-header">
+                            <h3>Heart Health Package</h3>
+                            <p class="pkg-subtitle">Cardiovascular screen</p>
+                            <div class="pkg-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">3,999</span>
+                            </div>
+                        </div>
+                        <div class="pkg-body">
+                            <ul class="pkg-features">
+                                <li><i class="fa-solid fa-check-circle"></i> Digital 12-Lead ECG Screen</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Comprehensive Lipid Profile</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Senior Cardiologist Consultation</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Treadmill Test (TMT) / Stress Test</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Blood Sugar Levels (Fasting & PP)</li>
+                            </ul>
+                            <button class="btn btn-secondary btn-full pkg-btn-book" data-package="Heart Health Package">Book Package</button>
+                        </div>
+                    </div>
+
+                    <!-- Package 4: Women's Health Package -->
+                    <div class="package-card reveal-item">
+                        <div class="pkg-header">
+                            <h3>Women's Health Package</h3>
+                            <p class="pkg-subtitle">Specialized screens for women</p>
+                            <div class="pkg-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">2,999</span>
+                            </div>
+                        </div>
+                        <div class="pkg-body">
+                            <ul class="pkg-features">
+                                <li><i class="fa-solid fa-check-circle"></i> Complete Blood Count & Iron Panel</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Pelvic / Gynae Ultrasound</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Thyroid Profile (T3, T4, TSH)</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Senior Gynecologist Consultation</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Calcium & Vitamin D Screens</li>
+                            </ul>
+                            <button class="btn btn-secondary btn-full pkg-btn-book" data-package="Women's Health Package">Book Package</button>
+                        </div>
+                    </div>
+
+                    <!-- Package 5: Senior Citizen Package -->
+                    <div class="package-card reveal-item">
+                        <div class="pkg-header">
+                            <h3>Senior Citizen Package</h3>
+                            <p class="pkg-subtitle">Geriatric wellness profile</p>
+                            <div class="pkg-price">
+                                <span class="currency">₹</span>
+                                <span class="amount">3,499</span>
+                            </div>
+                        </div>
+                        <div class="pkg-body">
+                            <ul class="pkg-features">
+                                <li><i class="fa-solid fa-check-circle"></i> Comprehensive Geriatric Blood Profile</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Cardiac Evaluation (ECG & Vitals)</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Bone Density Screen & Joint Check</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Senior Consultant Physician Consultation</li>
+                                <li><i class="fa-solid fa-check-circle"></i> Eye & Audiology General Review</li>
+                            </ul>
+                            <button class="btn btn-secondary btn-full pkg-btn-book" data-package="Senior Citizen Package">Book Package</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why-choose-section section-padding bg-light-gray" id="why-choose-us">
+            <div class="container">
+                <div class="grid-2-cols align-center">
+                    <div class="why-choose-content">
+                        <span class="section-badge">Why CarePlus?</span>
+                        <h2 class="section-title">Clinical Quality You Can Rely On</h2>
+                        <p class="section-description">We focus on building a safe, responsive, and comfortable environment for our patients, deploying international clinical protocols and treating you with patient-first empathy.</p>
+                        
+                        <div class="why-choose-grid">
+                            <!-- Detail 1 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-teal"><i class="fa-solid fa-user-doctor"></i></div>
+                                <div>
+                                    <h4>Experienced Specialists</h4>
+                                    <p>Direct accessibility to medical staff and qualified clinical heads.</p>
+                                </div>
+                            </div>
+                            <!-- Detail 2 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-blue"><i class="fa-solid fa-microscope"></i></div>
+                                <div>
+                                    <h4>Modern Medical Equipment</h4>
+                                    <p>Advanced diagnostic imagery tools and high-fidelity operation systems.</p>
+                                </div>
+                            </div>
+                            <!-- Detail 3 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-red"><i class="fa-solid fa-truck-medical"></i></div>
+                                <div>
+                                    <h4>24/7 Emergency Care</h4>
+                                    <p>Round-the-clock emergency responses, ambulance services and ICU beds.</p>
+                                </div>
+                            </div>
+                            <!-- Detail 4 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-green"><i class="fa-solid fa-calendar-check"></i></div>
+                                <div>
+                                    <h4>Online Appointment Booking</h4>
+                                    <p>Book real-time slots and bypass queues with instant alerts.</p>
+                                </div>
+                            </div>
+                            <!-- Detail 5 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-purple"><i class="fa-solid fa-folder-medical"></i></div>
+                                <div>
+                                    <h4>Digital Medical Records</h4>
+                                    <p>Banish paper charts. Secure portal records log all consultations and lab results.</p>
+                                </div>
+                            </div>
+                            <!-- Detail 6 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-cyan"><i class="fa-solid fa-file-invoice"></i></div>
+                                <div>
+                                    <h4>Fast Diagnostic Reports</h4>
+                                    <p>Digitally integrated pathology labs delivering outputs in record hours.</p>
+                                </div>
+                            </div>
+                            <!-- Detail 7 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-orange"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                                <div>
+                                    <h4>Affordable Health Packages</h4>
+                                    <p>Highly discounted customized testing profiles for preventative safety.</p>
+                                </div>
+                            </div>
+                            <!-- Detail 8 -->
+                            <div class="why-card reveal-item">
+                                <div class="why-icon text-pink"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                                <div>
+                                    <h4>Patient-Centered Care</h4>
+                                    <p>Empathetic workflows built around comfort, translation support, and guidance.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="why-choose-visual reveal-item">
+                        <div class="trust-badge-circle">
+                            <div class="inner-trust-ring">
+                                <span class="trust-percentage">99.8%</span>
+                                <span class="trust-label">Patient Satisfaction</span>
+                            </div>
+                        </div>
+                        <div class="why-illustration-box">
+                            <div class="medical-chart-card animate-float">
+                                <div class="chart-header">
+                                    <span>Vitals Monitor</span>
+                                    <i class="fa-solid fa-circle-check text-green"></i>
+                                </div>
+                                <div class="chart-lines">
+                                    <span class="line-val">HR: 72 bpm</span>
+                                    <span class="line-val">BP: 120/80</span>
+                                </div>
+                            </div>
+                            <div class="quality-stamp">
+                                <i class="fa-solid fa-user-shield"></i>
+                                <span>ISO 9001:2015</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities Section -->
+        <section class="facilities-section section-padding" id="facilities">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Infrastructure</span>
+                    <h2 class="section-title">Clinic Infrastructure & Facilities</h2>
+                    <p class="section-subtitle">Our facility offers a safe, accessible, and comfortable clinical environment equipped with premium logistics.</p>
+                </div>
+
+                <div class="facilities-grid">
+                    <!-- Facility 1 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-square-h"></i></div>
+                        <h3>Intensive Care Unit (ICU)</h3>
+                        <p>Fully equipped high-dependency beds with multi-channel monitors and ventilators.</p>
+                    </div>
+                    <!-- Facility 2 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-truck-medical"></i></div>
+                        <h3>Emergency Department</h3>
+                        <p>Dedicated critical trauma bays and emergency triage active 24 hours daily.</p>
+                    </div>
+                    <!-- Facility 3 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-vial"></i></div>
+                        <h3>Advanced Laboratory</h3>
+                        <p>Integrated pathology automation software handling complex cellular biochemistry.</p>
+                    </div>
+                    <!-- Facility 4 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-scissors"></i></div>
+                        <h3>Modern Operation Theatre</h3>
+                        <p>Ultra-clean HEPA filtered surgery suites with anesthetic and monitoring logs.</p>
+                    </div>
+                    <!-- Facility 5 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-prescription"></i></div>
+                        <h3>Pharmacy</h3>
+                        <p>Fully stocked medicine center handling chronic medication packages 24/7.</p>
+                    </div>
+                    <!-- Facility 6 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-truck-pickup"></i></div>
+                        <h3>Ambulance Service</h3>
+                        <p>Advanced cardiac life support (ACLS) vehicles on alert across city zones.</p>
+                    </div>
+                    <!-- Facility 7 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-couch"></i></div>
+                        <h3>Waiting Lounge</h3>
+                        <p>A relaxing, air-conditioned lounge with cafeteria access, Wi-Fi, and visual aids.</p>
+                    </div>
+                    <!-- Facility 8 -->
+                    <div class="facility-card reveal-item">
+                        <div class="fac-icon-wrapper"><i class="fa-solid fa-bed"></i></div>
+                        <h3>Private Patient Rooms</h3>
+                        <p>Ergonomic rooms with customized nursing buzzers, attached washrooms, and food menus.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section section-padding bg-light-gray" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Client Reviews</span>
+                    <h2 class="section-title">Patient Testimonials</h2>
+                    <p class="section-subtitle">Read feedback directly from families and individuals who placed their trust in CarePlus medical services.</p>
+                </div>
+
+                <!-- Testimonials Carousel Frame -->
+                <div class="testimonials-carousel-container reveal-item">
+                    <div class="testimonials-carousel" id="testimonialCarousel">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-content-box">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="testimonial-quote">"The doctors were extremely professional and caring. The appointment process was smooth and efficient."</p>
+                                <div class="patient-profile">
+                                    <div class="patient-avatar-circle">RK</div>
+                                    <div class="patient-info-meta">
+                                        <h4>Ramesh Kumar</h4>
+                                        <span>Chennai, Tamil Nadu</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content-box">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="testimonial-quote">"Excellent facilities and friendly staff. Highly recommended."</p>
+                                <div class="patient-profile">
+                                    <div class="patient-avatar-circle">PN</div>
+                                    <div class="patient-info-meta">
+                                        <h4>Priya Nair</h4>
+                                        <span>Adyar, Chennai</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content-box">
+                                <div class="rating-stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <p class="testimonial-quote">"Quick diagnostics and quality treatment."</p>
+                                <div class="patient-profile">
+                                    <div class="patient-avatar-circle">SP</div>
+                                    <div class="patient-info-meta">
+                                        <h4>Suresh Patel</h4>
+                                        <span>OMR, Chennai</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-navigation">
+                        <button class="carousel-btn prev-btn" id="prevTestimonial" aria-label="Previous Testimonial">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-dots" id="carouselDots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                        <button class="carousel-btn next-btn" id="nextTestimonial" aria-label="Next Testimonial">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Banner Section -->
+        <section class="emergency-section-banner">
+            <div class="container">
+                <div class="emergency-banner-content">
+                    <div class="banner-badge animate-pulse">
+                        <i class="fa-solid fa-kit-medical"></i> <span>24/7 EMERGENCY DEPT ACTIVE</span>
+                    </div>
+                    <h2>Need Emergency Care?</h2>
+                    <p>Our paramedics and critical trauma teams are available 24/7. Ambulances are routed immediately upon receiving your call.</p>
+                    <div class="emergency-phone-details">
+                        <div class="banner-phone-circle">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="banner-numbers">
+                            <span class="label">Emergency Helpline Number</span>
+                            <a href="tel:+919876543210" class="number">+91 98765 43210</a>
+                        </div>
+                    </div>
+                    <div class="ambulance-tagline">
+                        <i class="fa-solid fa-circle-check text-green"></i> Ambulance Service Available Anytime
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">Reach Out</span>
+                    <h2 class="section-title">Contact Us & Location</h2>
+                    <p class="section-subtitle">Get in touch with us for general queries, diagnostic collections, feedback, or administrative support.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Details Card -->
+                    <div class="contact-info-card reveal-item">
+                        <h3>CarePlus Multispeciality Clinic</h3>
+                        <p class="contact-card-sub text-muted">Affordable and accessible healthcare clinic based in Chennai.</p>
+                        
+                        <div class="contact-details-list">
+                            <!-- Address -->
+                            <div class="contact-detail-item">
+                                <div class="cd-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>123 Healthcare Avenue, <br>Chennai, Tamil Nadu, India</p>
+                                </div>
+                            </div>
+                            <!-- Phone -->
+                            <div class="contact-detail-item">
+                                <div class="cd-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                                </div>
+                            </div>
+                            <!-- Email -->
+                            <div class="contact-detail-item">
+                                <div class="cd-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                                <div>
+                                    <h4>Email Address</h4>
+                                    <p><a href="mailto:info@careplushospital.com">info@careplushospital.com</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Working Hours Box -->
+                        <div class="working-hours-card">
+                            <h3><i class="fa-regular fa-clock text-teal"></i> Working Hours</h3>
+                            <ul class="hours-list">
+                                <li>
+                                    <span>Monday – Saturday</span>
+                                    <span>8:00 AM – 9:00 PM</span>
+                                </li>
+                                <li>
+                                    <span>Sunday</span>
+                                    <span class="text-red">Emergency Services Only</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right: Map / Form Card -->
+                    <div class="contact-map-panel reveal-item">
+                        <!-- Mock Map Design -->
+                        <div class="mock-map-frame">
+                            <div class="map-inner">
+                                <div class="map-grid-pattern"></div>
+                                <div class="map-marker animate-bounce">
+                                    <div class="marker-pulse"></div>
+                                    <i class="fa-solid fa-hospital-user"></i>
+                                </div>
+                                <div class="map-popup-overlay">
+                                    <h5>Get Well Clinic (CarePlus)</h5>
+                                    <p>123 Healthcare Avenue, Chennai</p>
+                                    <a href="https://maps.google.com" target="_blank" class="map-route-btn"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section section-padding bg-light-gray" id="faq">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge">FAQ</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Got questions? We have answers for standard patients, scheduling queries, and report access details.</p>
+                </div>
+
+                <div class="faq-accordion-container reveal-item">
+                    <!-- Q1 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">How do I book an appointment?</span>
+                            <span class="faq-icon-indicator"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">Use our online booking form in the "Book Appointment" section, select your department, physician, and date/time. You can also call our helpline at <a href="tel:+919876543210">+91 98765 43210</a> for instant reservations.</p>
+                        </div>
+                    </div>
+                    <!-- Q2 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">Do you provide online consultations?</span>
+                            <span class="faq-icon-indicator"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">Yes, online consultations (tele-consultations) are available. You can book an online slot in the booking form. A medical representative will coordinate the secure meeting link on WhatsApp/Email.</p>
+                        </div>
+                    </div>
+                    <!-- Q3 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">Can I access reports online?</span>
+                            <span class="faq-icon-indicator"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">Yes, patients can download diagnostic reports through our Patient Portal. Simply click on the "Patient Portal" button in the header, log in with your registered mobile/email, and access all past checkups and PDF laboratory reports.</p>
+                        </div>
+                    </div>
+                    <!-- Q4 -->
+                    <div class="faq-item">
+                        <button class="faq-trigger" aria-expanded="false">
+                            <span class="faq-question">Is emergency care available 24/7?</span>
+                            <span class="faq-icon-indicator"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-panel">
+                            <p class="faq-answer">Yes, our emergency triage services, ICU facility, ambulance routing, and pharmacy operation operate 24 hours a day, 365 days a year. Our helpline +91 98765 43210 is dedicated to immediate patient transfers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="main-footer">
+        <div class="container footer-top-grid">
+            <!-- Col 1: About logo -->
+            <div class="footer-col footer-col-logo">
+                <a href="#" class="logo footer-logo">
+                    <div class="logo-icon-wrapper">
+                        <i class="fa-solid fa-house-medical logo-icon"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-title">Care<span>Plus</span></span>
+                        <span class="logo-subtitle">Get Well Clinic</span>
+                    </div>
+                </a>
+                <p class="footer-desc">CarePlus Multispeciality Clinic & Hospital is dedicated to premium clinical care. By integrating high-fidelity technology and seasoned experts, we deliver health solutions you can trust.</p>
+                <div class="social-links-grid">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <!-- Col 2: Navigation Links -->
+            <div class="footer-col">
+                <h3>Quick Navigation</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#specialities">Specialities</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Packages & Diagnostics -->
+            <div class="footer-col">
+                <h3>Our Offerings</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#packages">Health Packages</a></li>
+                    <li><a href="#diagnostics">Diagnostics & Tests</a></li>
+                    <li><a href="#booking">Book Appointment</a></li>
+                    <li><a href="#why-choose-us">Why Choose Us</a></li>
+                    <li><a href="#facilities">Our Facilities</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: Contact summary -->
+            <div class="footer-col">
+                <h3>Need Assistance?</h3>
+                <ul class="footer-contact-list">
+                    <li>
+                        <i class="fa-solid fa-phone text-teal"></i>
+                        <span><a href="tel:+919876543210">+91 98765 43210</a></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope text-teal"></i>
+                        <span><a href="mailto:info@careplushospital.com">info@careplushospital.com</a></span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-map-marker-alt text-teal"></i>
+                        <span>123 Healthcare Avenue, Chennai, Tamil Nadu, India</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <div class="container footer-bottom">
+            <p class="copyright-txt">Copyright &copy; 2026 CarePlus Multispeciality Clinic & Hospital. All Rights Reserved.</p>
+            <div class="footer-legal-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#terms">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Book Appointment CTA Button -->
+    <a href="#booking" class="sticky-booking-btn" id="stickyBookingBtn" aria-label="Book Appointment Now">
+        <i class="fa-regular fa-calendar-check"></i>
+        <span>Book Slot</span>
+    </a>
+
+    <!-- MODAL: Patient Portal Login -->
+    <div class="modal-overlay" id="portalLoginModal">
+        <div class="modal-card modal-auth-card">
+            <button class="modal-close-btn" id="closePortalLogin" aria-label="Close Portal Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header-badge"><i class="fa-solid fa-shield-halved"></i> CarePlus Secure Access</div>
+            <h3>Patient Portal Login</h3>
+            <p class="modal-sub">Log in to view reports, access appointments, and view digital records.</p>
+            
+            <form id="portalLoginForm" novalidate>
+                <div class="form-group">
+                    <label for="portalUsername">Mobile Number / Email Address</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user-circle input-icon"></i>
+                        <input type="text" id="portalUsername" placeholder="e.g. 9876543210 or patient@email.com" required autocomplete="username">
+                    </div>
+                    <span class="error-msg" id="portalUsernameError">Please enter a valid username</span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="portalPassword">Password / OTP</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock input-icon"></i>
+                        <input type="password" id="portalPassword" placeholder="••••••••" required autocomplete="current-password">
+                    </div>
+                    <span class="error-msg" id="portalPasswordError">Please enter your password</span>
+                </div>
+                
+                <div class="forgot-portal-creds">
+                    <a href="#" id="btnRequestOtp">Request OTP instead</a>
+                </div>
+
+                <!-- Simulation credentials tip -->
+                <div class="simulation-tip">
+                    <i class="fa-solid fa-circle-info"></i> <strong>Developer Test Tip:</strong> Use any valid values (e.g. <code>patient@careplus.com</code> & password <code>12345</code>) to log in.
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full btn-lg">
+                    <i class="fa-solid fa-right-to-bracket"></i> Authenticate & Enter
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: Patient Portal Dashboard -->
+    <div class="modal-overlay" id="portalDashboardModal">
+        <div class="modal-card modal-dashboard-card">
+            <button class="modal-close-btn" id="closePortalDashboard" aria-label="Close Dashboard"><i class="fa-solid fa-xmark"></i></button>
+            
+            <!-- Dashboard Grid Layout -->
+            <div class="dashboard-grid">
+                <!-- Sidebar -->
+                <aside class="dashboard-sidebar">
+                    <div class="patient-profile-summary">
+                        <div class="patient-avatar-large">RK</div>
+                        <h4 id="dashPatientName">Ramesh Kumar</h4>
+                        <span id="dashPatientID">Patient ID: CP-2026-9812</span>
+                    </div>
+                    
+                    <nav class="dash-nav">
+                        <button class="dash-nav-btn active" data-tab="records"><i class="fa-solid fa-folder-open"></i> Medical Records</button>
+                        <button class="dash-nav-btn" data-tab="appointments"><i class="fa-regular fa-calendar-check"></i> Appointments</button>
+                        <button class="dash-nav-btn" data-tab="labreports"><i class="fa-solid fa-vial-circle-check"></i> Lab Reports</button>
+                        <hr>
+                        <button class="btn btn-danger btn-full btn-sm btn-logout" id="portalLogoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Log Out</button>
+                    </nav>
+                </aside>
+
+                <!-- Dashboard Content Area -->
+                <div class="dashboard-body">
+                    <div class="dash-header">
+                        <h2>Patient Dashboard</h2>
+                        <span class="secure-tag"><i class="fa-solid fa-lock"></i> HIPAA Compliant Portal</span>
+                    </div>
+
+                    <!-- Dashboard Tab 1: Records -->
+                    <div class="dash-tab-content active" id="dashTab-records">
+                        <h3>Digital Medical Records</h3>
+                        <p class="section-desc">Access summaries of your previous clinician consults and active diagnoses.</p>
+                        
+                        <div class="records-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-details">
+                                    <span class="record-date">June 12, 2026</span>
+                                    <h4>Dr. Arjun Kumar (Cardiology Consult)</h4>
+                                    <p><strong>Primary Complaint:</strong> Mild chest heaviness during cardiovascular exercise. Normal stress ECG. Blood levels reviewed.</p>
+                                    <p class="record-meds"><strong>Prescribed Medications:</strong> Atorvastatin 10mg (1-0-0), Clopidogrel 75mg (0-1-0).</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-details">
+                                    <span class="record-date">May 20, 2026</span>
+                                    <h4>Dr. Priya Sharma (Dermatology Consult)</h4>
+                                    <p><strong>Primary Complaint:</strong> Mild dry dermatitis. Prescription lotion provided. Advised hydration routines.</p>
+                                    <p class="record-meds"><strong>Prescribed Medications:</strong> Hydrocortisone cream 1% (external use, 0-0-1).</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Tab 2: Appointments -->
+                    <div class="dash-tab-content" id="dashTab-appointments">
+                        <div class="dash-header-flex">
+                            <h3>Scheduled Appointments</h3>
+                            <a href="#booking" class="btn btn-secondary btn-sm" id="btnDashNewAppt"><i class="fa-solid fa-plus"></i> New Slot</a>
+                        </div>
+                        
+                        <div class="appointments-list-box" id="dashboardAppointmentsList">
+                            <!-- Populated dynamically by JS -->
+                            <div class="empty-state">
+                                <i class="fa-regular fa-calendar-times"></i>
+                                <p>No upcoming visits found.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dashboard Tab 3: Lab Reports -->
+                    <div class="dash-tab-content" id="dashTab-labreports">
+                        <h3>Online Laboratory Reports</h3>
+                        <p class="section-desc">Download authentic laboratory tests certified by CarePlus Pathology Heads.</p>
+                        
+                        <div class="reports-table-wrapper">
+                            <table class="reports-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Report Name</th>
+                                        <th>Department</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>June 11, 2026</td>
+                                        <td><strong>Complete Blood Profile (CBC)</strong></td>
+                                        <td>Pathology</td>
+                                        <td><span class="badge badge-success">Completed</span></td>
+                                        <td><button class="btn btn-secondary btn-sm btn-view-report" data-report-type="cbc"><i class="fa-solid fa-file-pdf"></i> Download</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>June 11, 2026</td>
+                                        <td><strong>Electrocardiogram (12-Lead ECG)</strong></td>
+                                        <td>Diagnostics</td>
+                                        <td><span class="badge badge-success">Completed</span></td>
+                                        <td><button class="btn btn-secondary btn-sm btn-view-report" data-report-type="ecg"><i class="fa-solid fa-file-pdf"></i> Download</button></td>
+                                    </tr>
+                                    <tr>
+                                        <td>May 19, 2026</td>
+                                        <td><strong>Lipid Profile Panel</strong></td>
+                                        <td>Pathology</td>
+                                        <td><span class="badge badge-success">Completed</span></td>
+                                        <td><button class="btn btn-secondary btn-sm btn-view-report" data-report-type="lipid"><i class="fa-solid fa-file-pdf"></i> Download</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Booking Confirmation Feedback -->
+    <div class="modal-overlay" id="bookingSuccessModal">
+        <div class="modal-card modal-feedback-card text-center">
+            <div class="success-icon-badge">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h2>Appointment Confirmed!</h2>
+            <p class="booking-success-subtitle">Thank you for choosing CarePlus. Your booking request was processed successfully.</p>
+            
+            <div class="booking-receipt-box">
+                <div class="receipt-row">
+                    <span>Patient Name:</span>
+                    <strong id="receiptName">Ramesh Kumar</strong>
+                </div>
+                <div class="receipt-row">
+                    <span>Department:</span>
+                    <strong id="receiptDept">Cardiology</strong>
+                </div>
+                <div class="receipt-row">
+                    <span>Doctor:</span>
+                    <strong id="receiptDoc">Dr. Arjun Kumar</strong>
+                </div>
+                <div class="receipt-row">
+                    <span>Appointment Slot:</span>
+                    <strong id="receiptSlot">June 22, 2026 | Morning</strong>
+                </div>
+                <div class="receipt-row receipt-id">
+                    <span>Appointment ID:</span>
+                    <strong id="receiptID">CP-APT-29381</strong>
+                </div>
+            </div>
+            
+            <div class="receipt-alert">
+                <i class="fa-regular fa-bell animate-pulse"></i> <span>A digital pass and instructions have been sent to your mobile number and email.</span>
+            </div>
+
+            <button class="btn btn-primary btn-full btn-lg" id="closeBookingSuccessBtn">Done & Close</button>
+        </div>
+    </div>
+
+    <!-- MODAL: Lab Report PDF/HTML Mockup View -->
+    <div class="modal-overlay" id="reportViewModal">
+        <div class="modal-card modal-report-card">
+            <button class="modal-close-btn" id="closeReportView" aria-label="Close Report"><i class="fa-solid fa-xmark"></i></button>
+            <div class="report-print-controls">
+                <button class="btn btn-outline btn-sm" id="printReportBtn"><i class="fa-solid fa-print"></i> Print Report</button>
+            </div>
+            
+            <!-- Styled Lab Report Document -->
+            <div class="lab-report-doc" id="printableReportDoc">
+                <!-- Report Header -->
+                <div class="report-doc-header">
+                    <div class="clinic-info">
+                        <h4>CAREPLUS MULTISPECIALITY CLINIC</h4>
+                        <p>123 Healthcare Avenue, Chennai, TN, India</p>
+                        <p>Phone: +91 98765 43210 | info@careplushospital.com</p>
+                    </div>
+                    <div class="hospital-seal">
+                        <i class="fa-solid fa-house-medical"></i>
+                    </div>
+                </div>
+                
+                <hr class="report-hr">
+
+                <!-- Patient & Lab Metadata -->
+                <div class="report-meta-grid">
+                    <div>
+                        <p><strong>Patient Name:</strong> <span class="rep-val" id="repPatientName">Ramesh Kumar</span></p>
+                        <p><strong>Age/Gender:</strong> <span class="rep-val">42 Years / Male</span></p>
+                        <p><strong>Patient ID:</strong> <span class="rep-val">CP-2026-9812</span></p>
+                    </div>
+                    <div>
+                        <p><strong>Report Date:</strong> <span class="rep-val" id="repDate">12-Jun-2026</span></p>
+                        <p><strong>Ref. Doctor:</strong> <span class="rep-val" id="repDoctor">Dr. Arjun Kumar</span></p>
+                        <p><strong>Sample ID:</strong> <span class="rep-val">SMP-98123A</span></p>
+                    </div>
+                </div>
+
+                <hr class="report-hr">
+                
+                <h3 class="report-doc-title" id="repTitle">COMPLETE BLOOD PROFILE (CBC)</h3>
+
+                <!-- Test results table -->
+                <div id="reportDocContent">
+                    <!-- Loaded dynamically via JS depending on test selected -->
+                </div>
+
+                <div class="report-doc-footer">
+                    <div class="report-signature-block">
+                        <span class="sig-placeholder"></span>
+                        <strong>Dr. Shalini Mukherji, MD</strong>
+                        <p>Chief Pathologist, CarePlus Labs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
